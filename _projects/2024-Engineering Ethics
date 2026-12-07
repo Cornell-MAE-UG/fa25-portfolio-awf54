@@ -1,0 +1,18 @@
+---
+layout: project
+title: Engineering Ethics Reflection
+description: reflection on engineering ethics
+technologies: [MATLAB, high-speed camera]
+image: /assets/images/handmixerphoto.jpg
+---
+
+
+For my engineering ethics class, blah blah blah.
+
+
+<div style="position:relative; width:900px; margin:0; padding:5;">
+  <!-- your PDF iframe or custom layout -->
+  <iframe src="{{ '/assets/MAE3260 - Hand Mixer Project.docx.pdf' | relative_url }}"
+          style="width:100%; height:900px; border:none;">
+  </iframe>
+</div>
