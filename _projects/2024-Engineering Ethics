@@ -2,17 +2,19 @@
 layout: project
 title: Engineering Ethics Reflection
 description: reflection on engineering ethics
-technologies: [MATLAB, high-speed camera]
+technologies: [MATLAB]
 image: /assets/images/handmixerphoto.jpg
 ---
 
 
-For my engineering ethics class, blah blah blah.
+The crashes of the Boeing 737 Max between 2018-2020 led to a thorough investigation of Boeing’s safety and design practices and shone a spotlight on ethical issues in engineering. The American Society of Mechanical Engineers (ASME), has a code of ethical rules that list how an engineer should act to protect the public and uphold the standards of mechanical engineering. Rule number one states that, “Engineers shall hold paramount the safety, health, and welfare of the public in the performance of their professional duties”, and guides the actions of all engineers (ASME Canon #1). Although engineers can strive to follow these ethical guidelines, there are many more factors at play that can make following these rules much more complicated. In the case of the Boeing 737 Max crashes, there was a compoundment of issues, including technology problems, deadline pressure, certification ambiguity, and lack of continuity or communication in regards to training pilots, that led to the fatal crashes. 
 
+One of the main problems in the Boeing 737 Max crashes was the pressure from upper-management to create a new plane model as quickly as possible to compete with Boeing’s main competitor, Airbus. In the design process, Boeing added new flight software, called MCAS, that was supposed to automatically push the nose of the plane downwards in order to maintain ideal angles of attack. This new software was a significant change to the planes, and yet Boeing did not include it in flight manuals or pilot training manuals, or inform pilots of the changes at all throughout flight training. This decision was made by upper management to streamline the training process and implement the new model as quickly as possible, as they knew that including this new element in training would slow the implementation of the plane commercially.
+This is an example of how organizational factors, such as hierarchical pressure, make it difficult for engineers to decide when to speak up to higher management. Economic pressure from competitive deadlines also influenced everyone at the company, as they knew that they needed to get the 737 in the air as fast as possible.
 
-<div style="position:relative; width:900px; margin:0; padding:5;">
-  <!-- your PDF iframe or custom layout -->
-  <iframe src="{{ '/assets/MAE3260 - Hand Mixer Project.docx.pdf' | relative_url }}"
-          style="width:100%; height:900px; border:none;">
-  </iframe>
-</div>
+Prevention strategies for the future need to be implemented at the individual, organizational, and systemic level. At the individual level, individual engineers need more training and awareness surrounding their rights to stand up to leadership to protect the safety of the public if they know that something is a danger. Individuals also need to go into the workforce understanding how their work can affect the lives of others, and should attend annual meetings where they are reminded of how influential their work is to the safety of others. In the case of the Boeing 737 Max, this change at the individual level would have led to more engineers speaking up against the company, and brought more attention to the issue. However, this change would not be enough without change at the organizational level.
+
+At the organizational level, a culture of safety needs to be created at every level of the company so that employees not only have the right to speak up, but are encouraged to speak up if something is unsafe or needs revisiting. This needs to be implemented by the company themselves, and employees who bring up issues should never be reprimanded for putting safety first. With this change, when employees spoke up about issues with the Boeing 737, the company would have listened to their concerns and paused production to get to the root of the issue, instead of ignoring the insights of their engineers. 
+
+At the systemic level, there needs to be a wider understanding between companies that competition and market growth should never come at the expense of the safety of their employees or customers. Certification of products should also be done by an outside regulation with no influence from other companies, and this regulation should be as in detail and strict for any company, regardless of size, power, prestige, or past reputation. With this systemic change, upper management would have been less likely to ignore the concerns brought up by their engineers. 
+
